@@ -25,9 +25,10 @@ public:
     App() = default;
 
     auto Init(std::span<char *> args) -> SDL_AppResult {
-        SDL_SetHint("SDL_MAIN_CALLBACK_RATE", "60");
+        chk(SDL_SetHint("SDL_MAIN_CALLBACK_RATE", "60"));
         chk(SDL_Init(SDL_INIT_VIDEO));
         window_ = SDL_CreateWindow("Codotaku", 800, 600, SDL_WINDOW_RESIZABLE);
+        chk(window_);
         UpdateSurface();
 
         return SDL_APP_CONTINUE;
