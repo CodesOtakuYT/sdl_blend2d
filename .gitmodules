@@ -1,0 +1,12 @@
+[submodule "3rdparty/SDL"]
+	path = 3rdparty/SDL
+	url = https://github.com/libsdl-org/SDL
+[submodule "3rdparty/blend2d"]
+	path = 3rdparty/blend2d
+	url = https://github.com/blend2d/blend2d
+[submodule "3rdparty/yoga"]
+	path = 3rdparty/yoga
+	url = https://github.com/react/yoga.git
+[submodule "3rdparty/asmjit"]
+	path = 3rdparty/asmjit
+	url = https://github.com/asmjit/asmjit.git
